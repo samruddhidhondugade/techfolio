@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion';
 
-const Card = ({ 
-  children, 
-  className = '', 
+const Card = ({
+  children,
+  className = '',
   hover = true,
-  ...props 
+  ...props
 }) => {
-  const baseStyles = 'rounded-3xl p-4 sm:p-6 transition-all duration-300 bg-white dark:bg-gray-800 shadow-md';
-  
+  const baseStyles = 'rounded-3xl p-4 sm:p-6 transition-all duration-300 bg-white dark:bg-gray-800 shadow-xl';
+
   const cardVariants = {
     initial: { opacity: 0, y: 20 },
     animate: { opacity: 1, y: 0 },

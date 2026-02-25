@@ -47,9 +47,8 @@ const Experience = () => {
               <motion.div
                 key={exp.id}
                 variants={itemVariants}
-                className={`relative flex items-start gap-6 ${
-                  index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
-                }`}
+                className={`relative flex items-start gap-6 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
+                  }`}
               >
                 {/* Timeline Dot */}
                 <div className="absolute left-8 md:left-1/2 w-4 h-4 bg-brand-mustard rounded-full border-4 border-white transform md:-translate-x-1/2 z-10"></div>
@@ -63,7 +62,7 @@ const Experience = () => {
                         <h3 className="text-lg sm:text-xl font-bold font-poppins text-black dark:text-white mb-1">
                           {exp.title}
                         </h3>
-                        <p className="text-brand-deepGreen dark:text-brand-leafGreen font-semibold mb-2">
+                        <p className="text-brand-deepGreen text-black dark:text-white font-semibold mb-2">
                           {exp.company}
                         </p>
                         <p className="text-black/60 dark:text-gray-400 text-sm mb-4">

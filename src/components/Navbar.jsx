@@ -21,7 +21,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
-      
+
       const sections = navItems.map(item => item.href.substring(1));
       const current = sections.find(section => {
         const element = document.getElementById(section);
@@ -50,11 +50,10 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled 
-          ? 'bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-lg' 
-          : 'bg-transparent'
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
+        ? 'bg-white/95 dark:bg-gray-900/95 backdrop-blur-md shadow-lg'
+        : 'bg-transparent'
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
@@ -65,7 +64,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
               e.preventDefault();
               scrollToSection('#hero');
             }}
-            className="w-12 h-12 bg-brand-lightGray rounded-full flex items-center justify-center hover:bg-brand-mustard hover:text-black transition-all duration-300 text-2xl font-bold font-poppins text-black dark:text-white"
+            className="w-12 h-12 bg-brand-lightGray dark:bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand-mustard dark:hover:bg-brand-mustard hover:text-black dark:hover:text-black transition-all duration-300 text-2xl font-bold font-poppins text-black dark:text-white"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
@@ -82,11 +81,10 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
                   e.preventDefault();
                   scrollToSection(item.href);
                 }}
-                className={`relative px-3 py-2 text-sm font-medium transition-colors ${
-                  activeSection === item.href.substring(1)
-                    ? 'text-brand-mustard'
-                    : 'text-black dark:text-white hover:text-brand-mustard'
-                }`}
+                className={`relative px-3 py-2 text-sm font-medium transition-colors ${activeSection === item.href.substring(1)
+                  ? 'text-brand-mustard'
+                  : 'text-black dark:text-white hover:text-brand-mustard'
+                  }`}
               >
                 {item.name}
                 {activeSection === item.href.substring(1) && (
@@ -149,11 +147,10 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
                     e.preventDefault();
                     scrollToSection(item.href);
                   }}
-                  className={`block px-4 py-3 rounded-lg text-base font-medium transition-colors ${
-                    activeSection === item.href.substring(1)
-                      ? 'bg-brand-mustard/20 text-brand-mustard'
-                      : 'text-black dark:text-white hover:bg-brand-lightGray dark:hover:bg-gray-800'
-                  }`}
+                  className={`block px-4 py-3 rounded-lg text-base font-medium transition-colors ${activeSection === item.href.substring(1)
+                    ? 'bg-brand-mustard/20 text-brand-mustard'
+                    : 'text-black dark:text-white hover:bg-brand-lightGray dark:hover:bg-gray-800'
+                    }`}
                 >
                   {item.name}
                 </a>

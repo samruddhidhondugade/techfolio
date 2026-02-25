@@ -5,13 +5,13 @@ export const portfolioConfig = {
   // Personal Information
   personal: {
     name: "Samruddhi Dhondugade",
-    role: "Full Stack Developer (Java | Spring Boot | React)",
-  
+    role: "Software Engineer | Java | Spring Boot | Microservices | REST APIs | React",
+
     tagline: "Code. Collaborate. Create. Deliver scalable solutions with a strong engineering mindset!",
     email: "samruddhidhondugade@gmail.com",
     location: "India",
     bio: "I am a dedicated Software Engineer who enjoys learning, building, and continuously improving. I love working in collaborative teams where ideas are shared, challenges are discussed, and solutions are built together. I adapt quickly to new environments, stay curious about new technologies, and always aim to deliver clean, reliable, and user-focused software 🚀",
-    resumeUrl: "https://drive.google.com/file/d/14IeQlCvr1VDx8frJSYFA_y_jln_JTN0R/view?usp=sharing", // Add your resume PDF path here
+    resumeUrl: "/resume.pdf", // Add your resume PDF path here
   },
 
   // Social Media Links
@@ -56,62 +56,54 @@ export const portfolioConfig = {
   projects: [
     {
       id: 1,
-      title: "E-Commerce Platform",
-      description: "A full-stack e-commerce solution with user authentication, product management, shopping cart, and payment integration.",
-      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800",
-      stack: ["React", "Spring Boot", "MySQL", "Stripe"],
-      github: "https://github.com/yourusername/ecommerce",
-      live: "https://ecommerce-demo.com",
-      featured: true,
+      title: "Solar Panel System – CRS",
+      description:
+        "A smart solution that recommends the best solar panel setup based on customer electricity consumption and installation constraints.",
+      image: "/public/Images/solarimg.webp",
+      stack: [
+        "Java",
+        "Spring Boot",
+        "React",
+        "PostgreSQL",
+        "Microservices",
+        "JWT",
+        "AWS (RDS)"
+      ],
+      github: "https://github.com/yourusername/crs", // Optional if private
+      live: "", // If no live link keep empty
+      featured: false,
     },
     {
       id: 2,
-      title: "Task Management App",
-      description: "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
-      image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800",
-      stack: ["Angular", "Spring Boot", "WebSocket", "PostgreSQL"],
-      github: "https://github.com/yourusername/taskmanager",
-      live: "https://taskmanager-demo.com",
-      featured: true,
+      title: "SolarLite – Small Scale Solar Solution",
+      description:
+        "A lightweight CRM for solar representatives with customer tracking, data storage using cookies, PDF export, and search features.",
+      image: "https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=800",
+      stack: ["HTML", "CSS", "JavaScript", "Excel Export"],
+      github: "https://github.com/yourusername/solarlite", // Optional
+      live: "",
+      featured: false,
     },
     {
       id: 3,
-      title: "Social Media Dashboard",
-      description: "Analytics dashboard for social media metrics with data visualization, real-time updates, and customizable widgets.",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
-      stack: ["React", "TypeScript", "Chart.js", "REST API"],
-      github: "https://github.com/yourusername/dashboard",
-      live: "https://dashboard-demo.com",
+      title: "Employee Management System",
+      description:
+        "Role-based employee CRUD system with REST APIs, search, pagination, and secure database operations.",
+      image: "https://images.unsplash.com/photo-1557426272-fc759fdf7a8d?w=800",
+      stack: ["Spring Boot", "Angular", "Hibernate", "MySQL"],
+      github: "https://github.com/yourusername/ems",
+      live: "",
       featured: false,
     },
     {
       id: 4,
-      title: "Blog Platform",
-      description: "A modern blog platform with markdown support, syntax highlighting, comment system, and admin panel.",
-      image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=800",
-      stack: ["React", "Node.js", "MongoDB", "Express"],
-      github: "https://github.com/yourusername/blog",
-      live: "https://blog-demo.com",
-      featured: false,
-    },
-    {
-      id: 5,
-      title: "Weather App",
-      description: "A beautiful weather application with location-based forecasts, interactive maps, and weather alerts.",
-      image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=800",
-      stack: ["React", "OpenWeather API", "Tailwind CSS"],
-      github: "https://github.com/yourusername/weather",
-      live: "https://weather-demo.com",
-      featured: false,
-    },
-    {
-      id: 6,
-      title: "Recipe Finder",
-      description: "Discover and save recipes with advanced filtering, meal planning, and shopping list generation.",
-      image: "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800",
-      stack: ["Angular", "Spring Boot", "MySQL", "REST API"],
-      github: "https://github.com/yourusername/recipes",
-      live: "https://recipes-demo.com",
+      title: "Portfolio Website",
+      description:
+        "My personal portfolio to showcase my skills, projects, and achievements.",
+      image: "/public/Images/portfolioimg.jpg",
+      stack: ["React", "Tailwind CSS", "Framer Motion"],
+      github: "https://github.com/yourusername/samruddhi-dhondugade-portfolio",
+      live: "https://samruddhi-portfolio.vercel.app",
       featured: false,
     },
   ],
@@ -127,26 +119,26 @@ export const portfolioConfig = {
       description: [
         "Key Responsibilities:",
 
-"Developed backend REST APIs using Spring Boot and Microservice Architecture",
+        "Developed backend REST APIs using Spring Boot and Microservice Architecture",
 
-"Implemented JWT Authentication with RSA validation",
+        "Implemented JWT Authentication with RSA validation",
 
-"Designed React UI and integrated APIs",
+        "Designed React UI and integrated APIs",
 
-"Automated Document Generation (Quotation + Govt. approval docs)",
+        "Automated Document Generation (Quotation + Govt. approval docs)",
 
-"Deployed application on AWS and managed DB using Amazon RDS",
+        "Deployed application on AWS and managed DB using Amazon RDS",
 
-"Added Logging + Exception Handling across services",
+        "Added Logging + Exception Handling across services",
 
-"Followed SOLID principles for clean code architecture",
+        "Followed SOLID principles for clean code architecture",
 
-"Used Postman for API testing and documentation",
+        "Used Postman for API testing and documentation",
 
-"Managed document storage in structured folder system",
-"Impact: Enhanced installation flow and recommendation accuracy for solar providers"
-        
-      ],  
+        "Managed document storage in structured folder system",
+        "Impact: Enhanced installation flow and recommendation accuracy for solar providers"
+
+      ],
       icon: "💼",
     },
     {
@@ -158,9 +150,9 @@ export const portfolioConfig = {
       description: [
         "Collaborated with team to design responsive client websites",
 
-       "Delivered static sites as per client branding and UX needs",
+        "Delivered static sites as per client branding and UX needs",
 
-       "Worked with HTML, CSS, JavaScript in real-world environment",
+        "Worked with HTML, CSS, JavaScript in real-world environment",
       ],
       icon: "🚀",
     },

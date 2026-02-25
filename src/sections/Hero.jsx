@@ -47,7 +47,7 @@ const Hero = () => {
           >
             {/* Hello Badge */}
             <motion.div variants={itemVariants}>
-              <span className="inline-block px-4 py-2 bg-brand-mustard/20 text-black rounded-full text-sm font-semibold">
+              <span className="inline-block px-4 py-2 bg-brand-mustard/20 text-black rounded-full text-sm font-semibold dark:text-white">
                 Hello There 👋
               </span>
             </motion.div>
@@ -94,11 +94,11 @@ const Hero = () => {
                 View My Portfolio
               </Button>
               <Button
-                href="#contact"
+                href={portfolioConfig.personal.resumeUrl}
                 variant="outline"
-                className="text-lg px-8 py-4"
+                className="text-lg px-8 py-4 dark:text-white"
               >
-                Hire Me
+                Resume
               </Button>
             </motion.div>
           </motion.div>
@@ -113,18 +113,18 @@ const Hero = () => {
             <div className="relative">
               {/* Rounded Background Shape */}
               <div className="absolute inset-0 bg-gradient-to-br from-brand-mustard/30 to-brand-leafGreen/30 rounded-[3rem] transform rotate-6"></div>
-              
+
               {/* Image Container */}
               <div className="relative bg-white dark:bg-gray-800 rounded-[3rem] p-4 sm:p-8 shadow-2xl">
-              <div className="aspect-square rounded-[2.5rem] overflow-hidden border-4 border-white dark:border-gray-700 shadow-lg">
+                <div className="aspect-square rounded-[2.5rem] overflow-hidden border-4 border-white dark:border-gray-700 shadow-lg">
 
-  <img
-    src="/Images/samruddhipic.jpg" // <-- Update this path to your actual picture location
-    alt="Profile"
-    className="w-full h-full object-cover"
-    loading="eager"
-  />
-</div>
+                  <img
+                    src="/Images/samruddhipic.png" // <-- Update this path to your actual picture location
+                    alt="Profile"
+                    className="w-full h-full object-cover"
+                    loading="eager"
+                  />
+                </div>
               </div>
 
               {/* Floating Badge */}

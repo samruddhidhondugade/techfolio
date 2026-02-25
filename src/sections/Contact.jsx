@@ -104,7 +104,7 @@ const Contact = () => {
               <div className="space-y-4 mb-8">
                 <div className="flex items-center gap-4">
 
-                  <div className="w-12 h-12 bg-brand-lightGray rounded-full flex items-center justify-center hover:bg-brand-mustard hover:text-black transition-all duration-300">
+                  <div className="w-10 h-10 bg-brand-lightGray rounded-full flex items-center justify-center hover:bg-brand-mustard hover:text-black transition-all duration-300">
                     <FaEnvelope className="text-brand-deepGreen" size={20} />
                   </div>
 
@@ -112,7 +112,7 @@ const Contact = () => {
                     {/* <p className="text-sm text-black/60">Email</p> */}
                     <a
                       href={`mailto:${portfolioConfig.personal.email}`}
-                      className="text-black font-semibold hover:text-brand-mustard transition-colors"
+                      className="text-black font-semibold hover:text-brand-mustard transition-colors dark:text-white dark:hover:text-brand-mustard"
                     >
                       {portfolioConfig.personal.email}
                     </a>
@@ -134,7 +134,7 @@ const Contact = () => {
                     transition={{ delay: index * 0.1 }}
                     whileHover={{ scale: 1.2, y: -5 }}
                     whileTap={{ scale: 0.9 }}
-                    className="w-12 h-12 bg-brand-lightGray rounded-full flex items-center justify-center text-brand-deepGreen hover:bg-brand-mustard hover:text-black transition-all duration-300"
+                    className="w-10 h-10 bg-brand-lightGray rounded-full flex items-center justify-center text-brand-deepGreen hover:bg-brand-mustard hover:text-black transition-all duration-300"
                     aria-label={social.label}
                   >
                     <social.icon size={20} />
@@ -151,7 +151,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="name"
-                    className="block text-sm font-semibold text-black mb-2"
+                    className="block text-sm font-semibold text-black mb-2 dark:text-white"
                   >
                     Name
                   </label>
@@ -170,7 +170,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="email"
-                    className="block text-sm font-semibold text-black mb-2"
+                    className="block text-sm font-semibold text-black mb-2 dark:text-white"
                   >
                     Email
                   </label>
@@ -189,7 +189,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="message"
-                    className="block text-sm font-semibold text-black mb-2"
+                    className="block text-sm font-semibold text-black mb-2 dark:text-white"
                   >
                     Message
                   </label>
@@ -200,7 +200,7 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     rows={6}
-                    className="w-full px-4 py-3 rounded-xl border-2 border-brand-lightGray bg-white text-black focus:ring-2 focus:ring-brand-mustard focus:border-brand-mustard transition-all resize-none"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-brand-lightGray bg-white text-black focus:ring-2 focus:ring-brand-mustard focus:border-brand-mustard transition-all resize-none dark:bg-gray-800 dark:text-white"
                     placeholder="Your message..."
                   />
                 </div>

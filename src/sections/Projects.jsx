@@ -76,7 +76,7 @@ const Projects = () => {
                     {project.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="px-3 py-1 bg-brand-lightGray dark:bg-gray-700 text-brand-deepGreen dark:text-brand-leafGreen text-xs font-medium rounded-full"
+                        className="px-3 py-1 bg-brand-lightGray dark:bg-gray-700 text-black dark:text-white text-xs font-medium rounded-full"
                       >
                         {tech}
                       </span>
@@ -84,7 +84,7 @@ const Projects = () => {
                   </div>
 
                   {/* Action Buttons */}
-                  <div className="flex gap-3 mt-auto">
+                  {/* <div className="flex gap-3 mt-auto">
                     <Button
                       href={project.github}
                       variant="outline"
@@ -101,7 +101,7 @@ const Projects = () => {
                     >
                       Live
                     </Button>
-                  </div>
+                  </div> */}
                 </div>
               </Card>
             </motion.div>

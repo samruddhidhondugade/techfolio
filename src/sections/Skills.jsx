@@ -38,7 +38,7 @@ const Skills = () => {
                   className="flex-shrink-0"
                 >
                   <div className="bg-brand-lightGray dark:bg-gray-700 rounded-2xl p-4 sm:p-6 w-28 h-28 sm:w-32 sm:h-32 flex flex-col items-center justify-center gap-2 sm:gap-3 shadow-md hover:shadow-xl transition-all">
-                    <IconComponent size={32} className="sm:w-10 sm:h-10 text-brand-deepGreen dark:text-brand-leafGreen" />
+                    <IconComponent size={32} style={{ color: skill.color }} className="sm:w-10 sm:h-10" />
                     <span className="text-xs sm:text-sm font-semibold text-black dark:text-white text-center">
                       {skill.name}
                     </span>

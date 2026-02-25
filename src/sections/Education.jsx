@@ -50,14 +50,14 @@ const Education = () => {
                   <Card className="relative pl-12">
                     {/* Timeline Dot */}
                     <div className="absolute left-6 top-6 w-3 h-3 bg-brand-mustard rounded-full border-4 border-white dark:border-gray-900"></div>
-                    
+
                     <div className="flex items-start gap-4">
                       <div className="text-3xl">{edu.icon}</div>
                       <div className="flex-1">
                         <h4 className="text-xl font-bold font-poppins text-black dark:text-white mb-1">
                           {edu.degree}
                         </h4>
-                        <p className="text-brand-deepGreen dark:text-brand-leafGreen font-semibold mb-2">
+                        <p className="text-black dark:text-white font-semibold mb-2">
                           {edu.field}
                         </p>
                         <p className="text-black/70 dark:text-gray-300 text-sm mb-2">
@@ -102,7 +102,7 @@ const Education = () => {
                             {course.period}
                           </span>
                         </div>
-                        <p className="text-brand-deepGreen dark:text-brand-leafGreen text-sm font-medium mb-2">
+                        <p className="text-black dark:text-white text-sm font-medium mb-2">
                           {course.platform}
                         </p>
                         <p className="text-black/70 dark:text-gray-300 text-sm leading-relaxed mb-3">
