@@ -68,7 +68,9 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            SD
+            <span className="text-brand-mustard">&lt;</span>
+            <span className="text-black dark:text-white">SD</span>
+            <span className="text-brand-mustard">&gt;</span>
           </motion.a>
 
           {/* Desktop Navigation */}

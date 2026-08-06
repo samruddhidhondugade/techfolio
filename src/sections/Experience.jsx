@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import SectionTitle from '../components/SectionTitle';
 import { portfolioConfig } from '../config/portfolio';
+import { CodeSymbol, CircleShape } from '../components/BackgroundShapes';
 
 const Experience = () => {
   const containerVariants = {
@@ -25,7 +26,14 @@ const Experience = () => {
   };
 
   return (
-    <section id="experience" className="py-16 bg-brand-lightGray dark:bg-gray-900">
+    <section id="experience" className="py-16 bg-brand-lightGray dark:bg-gray-900 relative overflow-hidden">
+      {/* Background Shapes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <CodeSymbol symbol="<" className="top-8 left-12 text-base font-bold" delay={0.5} duration={6} />
+        <CodeSymbol symbol="/>" className="bottom-16 right-12 text-base font-bold" delay={2} duration={8} />
+        <CircleShape className="top-1/3 right-10" size="w-10 h-10" delay={1.5} duration={5} />
+      </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
           subtitle="My Journey"

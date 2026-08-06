@@ -9,7 +9,7 @@ export const portfolioConfig = {
 
     tagline: "Code. Collaborate. Create. Deliver scalable solutions with a strong engineering mindset!",
     email: "samruddhidhondugade@gmail.com",
-    location: "India",
+    location: "Maharashtra, India",
     bio: "I am a dedicated Software Engineer who enjoys learning, building, and continuously improving. I love working in collaborative teams where ideas are shared, challenges are discussed, and solutions are built together. I adapt quickly to new environments, stay curious about new technologies, and always aim to deliver clean, reliable, and user-focused software 🚀",
     resumeUrl: "/resume.pdf", // Add your resume PDF path here
   },
@@ -104,6 +104,25 @@ export const portfolioConfig = {
       stack: ["React", "Tailwind CSS", "Framer Motion"],
       github: "https://github.com/yourusername/samruddhi-dhondugade-portfolio",
       live: "https://samruddhi-portfolio.vercel.app",
+      featured: false,
+    },
+    {
+      id: 5,
+      title: "File Upload System",
+      description:
+        "Implemented a file upload system using Spring Boot and MultipartFile with configurable file storage.",
+      image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
+      stack: [
+        "Java",
+        "Spring Boot",
+        "REST API",
+        "MultipartFile",
+        "HTML",
+        "Bootstrap",
+        "File Handling"
+      ],
+      github: "https://github.com/yourusername/file-upload-system",
+      live: "",
       featured: false,
     },
   ],

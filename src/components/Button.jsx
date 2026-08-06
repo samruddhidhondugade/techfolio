@@ -1,17 +1,18 @@
 import { motion } from 'framer-motion';
 
-const Button = ({ 
-  children, 
-  variant = 'primary', 
-  onClick, 
-  href, 
+const Button = ({
+  children,
+  variant = 'primary',
+  onClick,
+  href,
   icon: Icon,
+  iconPosition = 'right',
   className = '',
   type = 'button',
-  ...props 
+  ...props
 }) => {
-  const baseStyles = 'inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-2 sm:py-3 rounded-full font-semibold transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 text-sm sm:text-base';
-  
+  const baseStyles = 'group inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-2 sm:py-3 rounded-full font-semibold transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 text-sm sm:text-base';
+
   const variants = {
     primary: 'bg-brand-mustard text-black hover:bg-opacity-90 shadow-lg hover:shadow-xl focus:ring-brand-mustard',
     secondary: 'bg-brand-deepGreen text-white hover:bg-opacity-90 shadow-lg hover:shadow-xl focus:ring-brand-deepGreen',
@@ -35,8 +36,14 @@ const Button = ({
   const buttonClasses = `${baseStyles} ${variants[variant]} ${className}`;
   const buttonContent = (
     <>
-      {Icon && <Icon size={20} />}
-      {children}
+      {Icon && iconPosition === 'left' && <Icon size={20} />}
+      <span>{children}</span>
+      {Icon && iconPosition === 'right' && (
+        <Icon
+          size={20}
+          className="transition-transform duration-300 group-hover:translate-x-1"
+        />
+      )}
     </>
   );
 

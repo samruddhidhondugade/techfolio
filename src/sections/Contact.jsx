@@ -6,6 +6,7 @@ import SectionTitle from '../components/SectionTitle';
 import Button from '../components/Button';
 import { portfolioConfig } from '../config/portfolio';
 import emailjs from '@emailjs/browser';
+import { CircleShape, YellowGradient } from '../components/BackgroundShapes';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -78,7 +79,13 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-16 bg-white dark:bg-gray-800">
+    <section id="contact" className="py-16 bg-white dark:bg-gray-800 relative overflow-hidden">
+      {/* Background Shapes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <YellowGradient className="left-10 bottom-10" size="w-64 h-64" opacity="opacity-25 dark:opacity-15" />
+        <CircleShape className="top-12 right-12" size="w-20 h-20" delay={0.5} duration={9} />
+      </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
           subtitle="Get In Touch"
@@ -90,7 +97,7 @@ const Contact = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="grid md:grid-cols-2 gap-12"
+          className="grid md:grid-cols-1 gap-12"
         >
           {/* Contact Info */}
           <motion.div variants={itemVariants}>
@@ -146,7 +153,7 @@ const Contact = () => {
 
           {/* Contact Form */}
           <motion.div variants={itemVariants}>
-            <Card>
+            {/* <Card>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label
@@ -234,7 +241,7 @@ const Contact = () => {
                   {isSubmitting ? 'Sending...' : 'Send Message'}
                 </Button>
               </form>
-            </Card>
+            </Card> */}
           </motion.div>
         </motion.div>
       </div>

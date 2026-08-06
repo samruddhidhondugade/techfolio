@@ -1,10 +1,19 @@
 import { motion } from 'framer-motion';
 import { skills } from '../data/skills';
+import { DottedPattern, CodeSymbol, YellowGradient } from '../components/BackgroundShapes';
 
 const Skills = () => {
 
   return (
-    <section id="skills" className="py-16 bg-white dark:bg-gray-800">
+    <section id="skills" className="py-16 bg-white dark:bg-gray-800 relative overflow-hidden">
+      {/* Background Shapes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <YellowGradient className="left-1/3 top-10" size="w-64 h-64" opacity="opacity-20 dark:opacity-10" />
+        <CodeSymbol symbol="{" className="top-12 left-12 text-2xl font-bold" delay={0.5} duration={7} />
+        <CodeSymbol symbol="}" className="bottom-12 right-12 text-2xl font-bold" delay={2} duration={7} />
+        <DottedPattern className="bottom-4 left-1/4 text-brand-mustard/20" width={120} height={80} />
+      </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

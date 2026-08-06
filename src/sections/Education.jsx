@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import Card from '../components/Card';
 import SectionTitle from '../components/SectionTitle';
 import { portfolioConfig } from '../config/portfolio';
+import { DottedPattern, CircleShape, CodeSymbol } from '../components/BackgroundShapes';
 
 const Education = () => {
   const containerVariants = {
@@ -26,7 +27,14 @@ const Education = () => {
   };
 
   return (
-    <section id="education" className="py-16 bg-brand-lightGray dark:bg-gray-900">
+    <section id="education" className="py-16 bg-brand-lightGray dark:bg-gray-900 relative overflow-hidden">
+      {/* Background Shapes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <DottedPattern className="top-12 left-10 text-brand-mustard/20" width={120} height={120} />
+        <CircleShape className="bottom-12 right-8" size="w-12 h-12" delay={2} duration={8} />
+        <CodeSymbol symbol="()" className="top-24 right-1/4 text-xl" delay={1} duration={7} />
+      </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
           subtitle="My Learning Journey"

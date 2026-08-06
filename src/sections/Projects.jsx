@@ -4,6 +4,7 @@ import Card from '../components/Card';
 import SectionTitle from '../components/SectionTitle';
 import Button from '../components/Button';
 import { portfolioConfig } from '../config/portfolio';
+import { DottedPattern, CircleShape, YellowGradient } from '../components/BackgroundShapes';
 
 const Projects = () => {
   const containerVariants = {
@@ -28,7 +29,14 @@ const Projects = () => {
   };
 
   return (
-    <section id="projects" className="py-16 bg-white dark:bg-gray-800">
+    <section id="projects" className="py-16 bg-white dark:bg-gray-800 relative overflow-hidden">
+      {/* Background Shapes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <DottedPattern className="top-10 left-10 text-brand-mustard/20" width={140} height={140} />
+        <CircleShape className="bottom-12 right-12" size="w-16 h-16" delay={1} duration={7} />
+        <YellowGradient className="right-1/4 bottom-1/4" size="w-72 h-72" opacity="opacity-20 dark:opacity-10" />
+      </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
           subtitle="My Work"

@@ -1,7 +1,9 @@
 import { motion } from 'framer-motion';
-import { HiArrowRight } from 'react-icons/hi';
+import { HiArrowRight, HiDownload } from 'react-icons/hi';
+import { FaBriefcase, FaClock, FaCode, FaHeart } from 'react-icons/fa';
 import Button from '../components/Button';
 import { portfolioConfig } from '../config/portfolio';
+import { CodeSymbol, CircleShape, DottedPattern } from '../components/BackgroundShapes';
 
 const Hero = () => {
   const containerVariants = {
@@ -30,10 +32,18 @@ const Hero = () => {
       id="hero"
       className="min-h-screen flex items-center justify-center relative overflow-hidden bg-brand-lightGray dark:bg-gray-900 pt-20"
     >
-      {/* Background Blobs */}
-      <div className="absolute inset-0 overflow-hidden">
+      {/* Background Blobs & Floating Shapes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-20 right-10 w-96 h-96 bg-brand-mustard/20 rounded-full filter blur-3xl opacity-30"></div>
         <div className="absolute bottom-20 left-10 w-96 h-96 bg-brand-leafGreen/20 rounded-full filter blur-3xl opacity-30"></div>
+
+        {/* Subtle Background Elements */}
+        <DottedPattern className="top-24 right-12 text-brand-mustard/20" width={160} height={160} />
+        <CircleShape className="top-1/4 left-1/4" size="w-12 h-12" delay={1} duration={7} />
+        <CircleShape className="bottom-1/3 right-1/4" size="w-20 h-20" delay={3} duration={9} />
+        <CodeSymbol symbol="</>" className="top-40 left-20 text-lg" delay={0.5} duration={6} />
+        <CodeSymbol symbol="</>" className="bottom-32 right-1/3 text-xl" delay={2} duration={8} />
+        <CodeSymbol symbol="=>" className="top-1/2 right-12 text-lg" delay={1.5} duration={5} />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -48,16 +58,16 @@ const Hero = () => {
             {/* Hello Badge */}
             <motion.div variants={itemVariants}>
               <span className="inline-block px-4 py-2 bg-brand-mustard/20 text-black rounded-full text-sm font-semibold dark:text-white">
-                Hello There 👋
+                👋 Hello There!
               </span>
             </motion.div>
 
             {/* Name with Yellow Highlight */}
             <motion.h1
               variants={itemVariants}
-              className="text-4xl sm:text-5xl md:text-7xl font-bold font-poppins text-black dark:text-white leading-tight"
+              className="text-3xl sm:text-4xl md:text-6xl font-bold font-poppins text-black dark:text-white leading-tight"
             >
-              I'm{' '}
+              Hi, I'm{' '}
               <span className="text-brand-mustard">
                 {portfolioConfig.personal.name.split(' ')[0]}
               </span>
@@ -89,54 +99,94 @@ const Hero = () => {
                 href="#projects"
                 variant="primary"
                 icon={HiArrowRight}
+                iconPosition="right"
                 className="text-lg px-8 py-4"
               >
-                View My Portfolio
+                Explore My Work
               </Button>
               <Button
                 href={portfolioConfig.personal.resumeUrl}
                 variant="outline"
+                icon={HiDownload}
+                iconPosition="left"
                 className="text-lg px-8 py-4 dark:text-white"
               >
-                Resume
+                Download Resume
               </Button>
+            </motion.div>
+
+            {/* Quick Stats */}
+            <motion.div
+              variants={itemVariants}
+              className="grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-2 md:gap-x-8 pt-8 border-t border-black/10 dark:border-white/10"
+            >
+              {/* Stat 1 */}
+              <div className="flex flex-col md:border-r border-black/10 dark:border-white/10 md:pr-4">
+                <FaBriefcase className="text-brand-mustard text-xl md:text-2xl mb-2" />
+                <span className="text-2xl md:text-3xl font-extrabold text-black dark:text-white font-poppins leading-none">5+</span>
+                <span className="text-xs text-black/60 dark:text-gray-400 font-medium mt-2">Projects</span>
+              </div>
+              {/* Stat 2 */}
+              <div className="flex flex-col md:border-r border-black/10 dark:border-white/10 md:pr-4">
+                <FaClock className="text-brand-mustard text-xl md:text-2xl mb-2" />
+                <span className="text-2xl md:text-3xl font-extrabold text-black dark:text-white font-poppins leading-none">1+</span>
+                <span className="text-xs text-black/60 dark:text-gray-400 font-medium mt-2">Year Experience</span>
+              </div>
+              {/* Stat 3 */}
+              <div className="flex flex-col md:border-r border-black/10 dark:border-white/10 md:pr-4">
+                <FaCode className="text-brand-mustard text-xl md:text-2xl mb-2" />
+                <span className="text-2xl md:text-3xl font-extrabold text-black dark:text-white font-poppins leading-none">10+</span>
+                <span className="text-xs text-black/60 dark:text-gray-400 font-medium mt-2">Technologies</span>
+              </div>
+              {/* Stat 4 */}
+              <div className="flex flex-col">
+                <FaHeart className="text-brand-mustard text-xl md:text-2xl mb-2" />
+                <span className="text-2xl md:text-3xl font-extrabold text-black dark:text-white font-poppins leading-none">100%</span>
+                <span className="text-xs text-black/60 dark:text-gray-400 font-medium mt-2">Passion & Dedication</span>
+              </div>
             </motion.div>
           </motion.div>
 
           {/* Right Side - Image */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="relative"
+            // initial={{ opacity: 0, scale: 0.8 }}
+            // animate={{ opacity: 1, scale: 1 }}
+            // transition={{ duration: 0.8, delay: 0.3 }}
+            className="relative w-full max-w-[340px] sm:max-w-[440px] mx-auto md:ml-auto md:mr-12"
           >
-            <div className="relative">
-              {/* Rounded Background Shape */}
-              <div className="absolute inset-0 bg-gradient-to-br from-brand-mustard/30 to-brand-leafGreen/30 rounded-[3rem] transform rotate-6"></div>
+            {/* Soft Floating Animation Wrapper */}
+            <motion.div
+              animate={{ y: [0, -3, 0] }}
+              transition={{
+                repeat: Infinity,
+                repeatType: "mirror",
+                duration: 4,
+                ease: "easeInOut"
+              }}
+              className="relative"
+            >
+              {/* Pulsing Yellow Background Glow */}
+              <div className="absolute -inset-4 bg-brand-mustard/20 rounded-[2.5rem] filter blur-3xl opacity-75 animate-pulse dark:bg-brand-mustard/15"></div>
 
-              {/* Image Container */}
-              <div className="relative bg-white dark:bg-gray-800 rounded-[3rem] p-4 sm:p-8 shadow-2xl">
-                <div className="aspect-square rounded-[2.5rem] overflow-hidden border-4 border-white dark:border-gray-700 shadow-lg">
+              {/* Rotated Accent Background Shape */}
+              <div className="absolute inset-0 bg-gradient-to-br from-brand-mustard/40 to-brand-leafGreen/40 rounded-[2.5rem] transform rotate-6 shadow-lg"></div>
 
-                  <img
-                    src="/Images/samruddhipic.png" // <-- Update this path to your actual picture location
-                    alt="Profile"
-                    className="w-full h-full object-cover"
-                    loading="eager"
-                  />
+              {/* Image Card Container with Gradient Border */}
+              <div className="relative p-[3px] bg-gradient-to-br from-brand-mustard via-brand-leafGreen to-brand-deepGreen rounded-[2.5rem] shadow-2xl">
+                {/* Inner Card Solid Background */}
+                <div className="relative bg-white dark:bg-gray-800 rounded-[2.4rem] p-4 sm:p-5">
+                  {/* Subtle Inner Border Frame */}
+                  <div className="aspect-square rounded-[2rem] overflow-hidden border border-brand-mustard/20 dark:border-gray-700/50 shadow-inner">
+                    <img
+                      src="/Images/samruddhipic.png"
+                      alt="Profile"
+                      className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-110"
+                      loading="eager"
+                    />
+                  </div>
                 </div>
               </div>
-
-              {/* Floating Badge */}
-              {/* <motion.div
-                initial={{ y: 0 }}
-                animate={{ y: [0, -10, 0] }}
-                transition={{ repeat: Infinity, duration: 2 }}
-                className="absolute -bottom-4 -right-4 bg-brand-mustard text-black px-6 py-3 rounded-full shadow-lg font-semibold"
-              >
-                Software Engineer
-              </motion.div> */}
-            </div>
+            </motion.div>
           </motion.div>
         </div>
       </div>

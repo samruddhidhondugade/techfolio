@@ -3,6 +3,7 @@ import { FaMapMarkerAlt, FaEnvelope } from 'react-icons/fa';
 import Card from '../components/Card';
 import SectionTitle from '../components/SectionTitle';
 import { portfolioConfig } from '../config/portfolio';
+import { DottedPattern, CircleShape } from '../components/BackgroundShapes';
 
 const About = () => {
   const containerVariants = {
@@ -27,7 +28,13 @@ const About = () => {
   };
 
   return (
-    <section id="about" className="py-16 bg-white dark:bg-gray-800">
+    <section id="about" className="py-16 bg-white dark:bg-gray-800 relative overflow-hidden">
+      {/* Background Shapes */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <DottedPattern className="top-10 right-10 text-brand-mustard/25" width={120} height={120} />
+        <CircleShape className="bottom-12 left-12" size="w-14 h-14" delay={2} duration={8} />
+      </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
           subtitle="Get to know me"
@@ -44,11 +51,11 @@ const About = () => {
           {/* <motion.div variants={itemVariants} className="order-2 md:order-1 items-center justify-center">
             <div className="items-center justify-center">
               Rounded Background Shape */}
-              {/* <div className="absolute inset-0 bg-gradient-to-br from-brand-mustard/30 to-brand-leafGreen/30 rounded-[3rem] transform rotate-6"></div> */}
-              
-              {/* Image Container */}
-               {/* <div className="relative bg-white dark:bg-gray-800 rounded-[3rem] p-4 shadow-2xl"> */}
-                {/*<div className="flex items-center justify-center"> 
+          {/* <div className="absolute inset-0 bg-gradient-to-br from-brand-mustard/30 to-brand-leafGreen/30 rounded-[3rem] transform rotate-6"></div> */}
+
+          {/* Image Container */}
+          {/* <div className="relative bg-white dark:bg-gray-800 rounded-[3rem] p-4 shadow-2xl"> */}
+          {/*<div className="flex items-center justify-center"> 
                   <div className="text-white text-6xl font-bold ">
                     {portfolioConfig.personal.name
                       .split(' ')
@@ -58,8 +65,8 @@ const About = () => {
                  </div>
               </div> */}
 
-              {/* Decorative elements */}
-              {/* <div className="absolute -top-4 -right-4 w-2 h-2 bg-brand-mustard/30 rounded-full blur-2xl opacity-50"></div>
+          {/* Decorative elements */}
+          {/* <div className="absolute -top-4 -right-4 w-2 h-2 bg-brand-mustard/30 rounded-full blur-2xl opacity-50"></div>
               <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-brand-leafGreen/30 rounded-full blur-2xl opacity-50"></div> 
             </div>
           </motion.div>*/}
@@ -81,11 +88,11 @@ const About = () => {
                   <FaMapMarkerAlt className="text-brand-mustard" />
                   {portfolioConfig.personal.location}
                 </div>
-                <div className="flex items-center gap-2 px-3 sm:px-4 py-2 bg-brand-lightGray dark:bg-gray-700 text-black dark:text-white rounded-full text-xs sm:text-sm font-medium">
+                {/* <div className="flex items-center gap-2 px-3 sm:px-4 py-2 bg-brand-lightGray dark:bg-gray-700 text-black dark:text-white rounded-full text-xs sm:text-sm font-medium">
                   <FaEnvelope className="text-brand-mustard" />
                   <span className="hidden sm:inline">{portfolioConfig.personal.email}</span>
                   <span className="sm:hidden">Email</span>
-                </div> 
+                </div> */}
               </div>
             </Card>
           </motion.div>
