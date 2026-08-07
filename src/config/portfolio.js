@@ -59,7 +59,7 @@ export const portfolioConfig = {
       title: "Solar Panel System – CRS",
       description:
         "A smart solution that recommends the best solar panel setup based on customer electricity consumption and installation constraints.",
-      image: "/public/Images/solarimg.webp",
+      image: "/Images/solarimg.webp",
       stack: [
         "Java",
         "Spring Boot",
@@ -100,7 +100,7 @@ export const portfolioConfig = {
       title: "Portfolio Website",
       description:
         "My personal portfolio to showcase my skills, projects, and achievements.",
-      image: "/public/Images/portfolioimg.jpg",
+      image: "/Images/portfolioimg.jpg",
       stack: ["React", "Tailwind CSS", "Framer Motion"],
       github: "https://github.com/yourusername/samruddhi-dhondugade-portfolio",
       live: "https://samruddhi-portfolio.vercel.app",

@@ -178,7 +178,7 @@ const Hero = () => {
                   {/* Subtle Inner Border Frame */}
                   <div className="aspect-square rounded-[2rem] overflow-hidden border border-brand-mustard/20 dark:border-gray-700/50 shadow-inner">
                     <img
-                      src="/Images/samruddhipic.png"
+                      src="/Images/samruddhiii.png"
                       alt="Profile"
                       className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-110"
                       loading="eager"
