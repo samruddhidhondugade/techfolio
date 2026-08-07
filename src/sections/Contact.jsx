@@ -106,7 +106,7 @@ const Contact = () => {
                 Let's Work Together
               </h3>
               <p className="text-black/70 dark:text-gray-300 mb-8 leading-relaxed">
-                I’d love to hear from you! Whether you need a developer, have a question, or just want to connect, feel free to reach out.
+                I’d love to hear from you! Whether you need a developer, have a question, or just want to connect, feel free to reachout.
               </p>
               <div className="space-y-4 mb-8">
                 <div className="flex items-center gap-4">
