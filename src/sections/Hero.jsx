@@ -118,28 +118,28 @@ const Hero = () => {
             {/* Quick Stats */}
             <motion.div
               variants={itemVariants}
-              className="grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-2 md:gap-x-8 pt-8 border-t border-black/10 dark:border-white/10"
+              className="grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-2 md:gap-x-8 pt-8 border-t border-black/10 dark:border-white/10 text-center"
             >
               {/* Stat 1 */}
-              <div className="flex flex-col md:border-r border-black/10 dark:border-white/10 md:pr-4">
+              <div className="flex flex-col items-center text-center md:border-r border-black/10 dark:border-white/10 md:pr-4">
                 <FaBriefcase className="text-brand-mustard text-xl md:text-2xl mb-2" />
                 <span className="text-2xl md:text-3xl font-extrabold text-black dark:text-white font-poppins leading-none">5+</span>
                 <span className="text-xs text-black/60 dark:text-gray-400 font-medium mt-2">Projects</span>
               </div>
               {/* Stat 2 */}
-              <div className="flex flex-col md:border-r border-black/10 dark:border-white/10 md:pr-4">
+              <div className="flex flex-col items-center text-center md:border-r border-black/10 dark:border-white/10 md:pr-4">
                 <FaClock className="text-brand-mustard text-xl md:text-2xl mb-2" />
                 <span className="text-2xl md:text-3xl font-extrabold text-black dark:text-white font-poppins leading-none">1+</span>
                 <span className="text-xs text-black/60 dark:text-gray-400 font-medium mt-2">Year Experience</span>
               </div>
               {/* Stat 3 */}
-              <div className="flex flex-col md:border-r border-black/10 dark:border-white/10 md:pr-4">
+              <div className="flex flex-col items-center text-center md:border-r border-black/10 dark:border-white/10 md:pr-4">
                 <FaCode className="text-brand-mustard text-xl md:text-2xl mb-2" />
                 <span className="text-2xl md:text-3xl font-extrabold text-black dark:text-white font-poppins leading-none">10+</span>
                 <span className="text-xs text-black/60 dark:text-gray-400 font-medium mt-2">Technologies</span>
               </div>
               {/* Stat 4 */}
-              <div className="flex flex-col">
+              <div className="flex flex-col items-center text-center">
                 <FaHeart className="text-brand-mustard text-xl md:text-2xl mb-2" />
                 <span className="text-2xl md:text-3xl font-extrabold text-black dark:text-white font-poppins leading-none">100%</span>
                 <span className="text-xs text-black/60 dark:text-gray-400 font-medium mt-2">Passion & Dedication</span>
@@ -185,11 +185,55 @@ const Hero = () => {
                     />
                   </div>
                 </div>
+
+              </div>
+
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.8, duration: 0.5 }}
+              className="flex justify-center mt-4"
+            >
+              <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-2
+                  bg-green-50 dark:bg-green-900/20
+                  text-green-700 dark:text-green-400
+                  border border-green-100 dark:border-green-800
+                  rounded-full shadow-sm
+                  text-xs sm:text-sm font-medium
+                  whitespace-nowrap">
+                <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+                Available for Opportunities
               </div>
             </motion.div>
           </motion.div>
+
+
         </div>
       </div>
+      {/* Scroll Indicator */}
+      <motion.div
+        initial={{ opacity: 0, x: 20 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ delay: 1.5, duration: 0.8 }}
+        className="absolute right-4 sm:right-6 md:right-8 lg:right-12 bottom-8 md:bottom-10 hidden sm:flex flex-col items-center gap-1 text-black/50 dark:text-white/50"
+      >
+        <span className="text-xs font-medium tracking-wide">
+
+        </span>
+
+        <motion.span
+          animate={{ y: [0, 6, 0] }}
+          transition={{
+            duration: 1.5,
+            repeat: Infinity,
+            ease: "easeInOut",
+          }}
+          className="text-xl text-brand-mustard"
+        >
+          ↓
+        </motion.span>
+      </motion.div>
     </section>
   );
 };
