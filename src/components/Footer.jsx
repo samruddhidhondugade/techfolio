@@ -22,7 +22,7 @@ const Footer = () => {
             viewport={{ once: true }}
             className="text-white/80 text-sm"
           >
-            © {currentYear} {portfolioConfig.personal.name}. All rights reserved.
+            ©{currentYear} {portfolioConfig.personal.name}. All rights reserved.
           </motion.p>
 
           {/* Social Links */}

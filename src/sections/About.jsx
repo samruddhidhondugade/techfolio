@@ -3,7 +3,7 @@ import { FaMapMarkerAlt, FaEnvelope } from 'react-icons/fa';
 import Card from '../components/Card';
 import SectionTitle from '../components/SectionTitle';
 import { portfolioConfig } from '../config/portfolio';
-import { DottedPattern, CircleShape } from '../components/BackgroundShapes';
+import { DottedPattern } from '../components/BackgroundShapes';
 
 const About = () => {
   const containerVariants = {
@@ -32,7 +32,6 @@ const About = () => {
       {/* Background Shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <DottedPattern className="top-10 right-10 text-brand-mustard/25" width={120} height={120} />
-        <CircleShape className="bottom-12 left-12" size="w-14 h-14" delay={2} duration={8} />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

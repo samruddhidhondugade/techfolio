@@ -21,6 +21,8 @@ import {
   SiMongodb,
   SiTailwindcss
 } from 'react-icons/si';
+import { HiLightningBolt, HiOutlineShieldCheck, HiOutlineCode, HiOutlineSupport } from 'react-icons/hi';
+
 
 export const skills = [
   { id: 1, name: 'React', icon: FaReact, color: '#61DAFB' },
@@ -38,6 +40,29 @@ export const skills = [
   { id: 13, name: 'CSS3', icon: FaCss3Alt, color: '#1572B6' },
   // { id: 14, name: 'Tailwind CSS', icon: SiTailwindcss },
   { id: 15, name: 'Git & Github', icon: FaGitAlt, color: '#F05032' },
-  // { id: 16, name: 'Docker', icon: FaDocker },
+  { id: 16, name: 'Docker', icon: FaDocker, color: '#2496ED' },
   { id: 17, name: 'AWS', icon: FaAws, color: '#FF9900' },
+];
+
+export const highlights = [
+  {
+    icon: HiLightningBolt,
+    title: 'Continuous Learning',
+    description: 'learning & improving',
+  },
+  {
+    icon: HiOutlineSupport,
+    title: 'Best Practices',
+    description: 'Clean & scalable code',
+  },
+  {
+    icon: HiOutlineShieldCheck,
+    title: 'Performance Focused',
+    description: 'Optimized solutions',
+  },
+  {
+    icon: HiOutlineCode,
+    title: 'Problem Solver',
+    description: 'Creative thinking',
+  },
 ];

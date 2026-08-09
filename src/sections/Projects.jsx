@@ -29,7 +29,7 @@ const Projects = () => {
   };
 
   return (
-    <section id="projects" className="py-16 bg-white dark:bg-gray-800 relative overflow-hidden">
+    <section id="projects" className="py-10 bg-white dark:bg-gray-800 relative overflow-hidden">
       {/* Background Shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <DottedPattern className="top-10 left-10 text-brand-mustard/20" width={140} height={140} />
@@ -40,7 +40,8 @@ const Projects = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
           subtitle="My Work"
-          title="Projects"
+          title="Featured Projects"
+          description="Real-world applications built with modern technologies."
         />
 
         <motion.div
@@ -48,13 +49,19 @@ const Projects = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6"
         >
           {portfolioConfig.projects.map((project) => (
-            <motion.div key={project.id} variants={itemVariants}>
-              <Card className="p-0 overflow-hidden h-full flex flex-col">
+            <motion.div
+              key={project.id}
+              variants={itemVariants}
+              whileHover={{ y: -8 }}
+              transition={{ duration: 0.3 }}
+              className="h-full"
+            >
+              <Card className="group p-0 overflow-hidden h-full flex flex-col hover:shadow-2xl transition-shadow duration-300">
                 {/* Project Image */}
-                <div className="relative h-48 overflow-hidden">
+                <div className="relative h-44 sm:h-48 overflow-hidden">
                   <motion.img
                     src={project.image}
                     alt={project.title}
@@ -71,20 +78,31 @@ const Projects = () => {
                 </div>
 
                 {/* Project Content */}
-                <div className="p-6 flex-1 flex flex-col">
-                  <h3 className="text-lg sm:text-xl font-bold font-poppins mb-2 text-black dark:text-white">
+                <div className="p-4 sm:p-5 flex-1 flex flex-col">
+                  <h3 className="text-xl font-bold font-poppins mb-2 text-black dark:text-white group-hover:text-brand-mustard transition-colors duration-300">
                     {project.title}
                   </h3>
-                  <p className="text-black/70 dark:text-gray-300 mb-4 text-sm leading-relaxed flex-1">
+                  <p className="text-black/70 dark:text-gray-300 mb-4 text-sm leading-relaxed line-clamp-3">
                     {project.description}
                   </p>
 
                   {/* Tech Stack */}
-                  <div className="flex flex-wrap gap-2 mb-4">
+                  <div className="flex flex-wrap gap-1.5 mb-4">
                     {project.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="px-3 py-1 bg-brand-lightGray dark:bg-gray-700 text-black dark:text-white text-xs font-medium rounded-full"
+                        className="
+                              px-3 py-1.5
+                              bg-gray-100 dark:bg-gray-700
+                              text-gray-700 dark:text-gray-200
+                              text-xs font-medium
+                              rounded-full
+                              border border-gray-200 dark:border-gray-600
+                              transition-colors
+                              duration-300
+                              hover:border-brand-mustard
+                              hover:bg-brand-mustard/10
+                            "
                       >
                         {tech}
                       </span>
@@ -92,24 +110,32 @@ const Projects = () => {
                   </div>
 
                   {/* Action Buttons */}
-                  {/* <div className="flex gap-3 mt-auto">
-                    <Button
-                      href={project.github}
-                      variant="outline"
-                      icon={FaGithub}
-                      className="flex-1 text-sm py-2"
-                    >
-                      Code
-                    </Button>
-                    <Button
-                      href={project.live}
-                      variant="primary"
-                      icon={FaExternalLinkAlt}
-                      className="flex-1 text-sm py-2"
-                    >
-                      Live
-                    </Button>
-                  </div> */}
+                  <div className="flex items-center justify-between pt-4 mt-auto border-t border-gray-100 dark:border-gray-700">
+
+                    {/* GitHub */}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="
+                                  inline-flex items-center gap-2
+                                  text-sm font-semibold
+                                  text-black dark:text-white
+                                  hover:text-brand-mustard
+                                  transition-colors duration-300
+                                "
+                      >
+                        <FaGithub size={17} />
+                        GitHub
+                        <FaExternalLinkAlt size={11} />
+                      </a>
+                    )}
+
+                    {/* Live Demo */}
+
+                  </div>
+
                 </div>
               </Card>
             </motion.div>

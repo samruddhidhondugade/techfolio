@@ -1,5 +1,3 @@
-import { motion } from 'framer-motion';
-
 const Card = ({
   children,
   className = '',
@@ -15,7 +13,7 @@ const Card = ({
   };
 
   return (
-    <motion.div
+    <div
       className={`${baseStyles} ${className}`}
       variants={cardVariants}
       initial="initial"
@@ -25,7 +23,7 @@ const Card = ({
       {...props}
     >
       {children}
-    </motion.div>
+    </div>
   );
 };
 

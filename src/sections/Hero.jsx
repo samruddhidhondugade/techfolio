@@ -3,7 +3,7 @@ import { HiArrowRight, HiDownload } from 'react-icons/hi';
 import { FaBriefcase, FaClock, FaCode, FaHeart } from 'react-icons/fa';
 import Button from '../components/Button';
 import { portfolioConfig } from '../config/portfolio';
-import { CodeSymbol, CircleShape, DottedPattern } from '../components/BackgroundShapes';
+import { CodeSymbol, DottedPattern } from '../components/BackgroundShapes';
 
 const Hero = () => {
   const containerVariants = {
@@ -39,11 +39,8 @@ const Hero = () => {
 
         {/* Subtle Background Elements */}
         <DottedPattern className="top-24 right-12 text-brand-mustard/20" width={160} height={160} />
-        <CircleShape className="top-1/4 left-1/4" size="w-12 h-12" delay={1} duration={7} />
-        <CircleShape className="bottom-1/3 right-1/4" size="w-20 h-20" delay={3} duration={9} />
         <CodeSymbol symbol="</>" className="top-40 left-20 text-lg" delay={0.5} duration={6} />
         <CodeSymbol symbol="</>" className="bottom-32 right-1/3 text-xl" delay={2} duration={8} />
-        <CodeSymbol symbol="=>" className="top-1/2 right-12 text-lg" delay={1.5} duration={5} />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -178,7 +175,7 @@ const Hero = () => {
                   {/* Subtle Inner Border Frame */}
                   <div className="aspect-square rounded-[2rem] overflow-hidden border border-brand-mustard/20 dark:border-gray-700/50 shadow-inner">
                     <img
-                      src="/Images/samruddhiii.png"
+                      src="/Images/samruddhiii.webp"
                       alt="Profile"
                       className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-110"
                       loading="eager"
@@ -207,7 +204,6 @@ const Hero = () => {
               </div>
             </motion.div>
           </motion.div>
-
 
         </div>
       </div>

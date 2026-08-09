@@ -26,7 +26,7 @@ const Experience = () => {
   };
 
   return (
-    <section id="experience" className="py-16 bg-brand-lightGray dark:bg-gray-900 relative overflow-hidden">
+    <section id="experience" className="py-10 bg-brand-lightGray dark:bg-gray-900 relative overflow-hidden">
       {/* Background Shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <CodeSymbol symbol="<" className="top-8 left-12 text-base font-bold" delay={0.5} duration={6} />

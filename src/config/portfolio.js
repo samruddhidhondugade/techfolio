@@ -56,22 +56,29 @@ export const portfolioConfig = {
   projects: [
     {
       id: 1,
-      title: "Solar Panel System – CRS",
+      title: "AI-Powered Microservices Platform",
       description:
-        "A smart solution that recommends the best solar panel setup based on customer electricity consumption and installation constraints.",
-      image: "/Images/solarimg.webp",
+        "A full-stack microservices application built with Spring Boot, featuring AI-powered recommendations, asynchronous event processing, secure authentication, and scalable service communication.",
+
+      image: "/Images/microservices-ai.webp",
+
       stack: [
-        "Java",
         "Spring Boot",
-        "React",
-        "PostgreSQL",
         "Microservices",
-        "JWT",
-        "AWS (RDS)"
+        "React",
+        "Spring Cloud",
+        "Kafka",
+        "MongoDB",
+        "PostgreSQL",
+        "Keycloak",
+        "OAuth2",
+        "Google Gemini",
+        "AWS"
       ],
-      github: "https://github.com/yourusername/crs", // Optional if private
-      live: "", // If no live link keep empty
-      featured: false,
+
+      github: "https://github.com/yourusername/solarlite",
+      live: "",
+      featured: true,
     },
     {
       id: 2,
