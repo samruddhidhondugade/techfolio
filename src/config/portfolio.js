@@ -56,11 +56,11 @@ export const portfolioConfig = {
   projects: [
     {
       id: 1,
-      title: "AI-Powered Microservices Platform",
+      title: "Smart Fitness Tracker",
       description:
         "A full-stack microservices application built with Spring Boot, featuring AI-powered recommendations, asynchronous event processing, secure authentication, and scalable service communication.",
 
-      image: "/Images/microservices-ai.webp",
+      image: "/Images/fitness.jpeg",
 
       stack: [
         "Spring Boot",
@@ -78,16 +78,27 @@ export const portfolioConfig = {
 
       github: "https://github.com/yourusername/solarlite",
       live: "",
-      featured: true,
+      featured: false,
     },
     {
       id: 2,
-      title: "SolarLite – Small Scale Solar Solution",
+      title: "Audio Transcription",
       description:
-        "A lightweight CRM for solar representatives with customer tracking, data storage using cookies, PDF export, and search features.",
-      image: "https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=800",
-      stack: ["HTML", "CSS", "JavaScript", "Excel Export"],
-      github: "https://github.com/yourusername/solarlite", // Optional
+        "An application that converts uploaded audio files into the generated transcription as a text response.",
+
+      image: "/Images/audio-to-text.webp",
+
+      stack: [
+        "Java",
+        "Spring Boot",
+        "Spring AI",
+        "OpenAI Whisper",
+        "REST API",
+        "Multipart File Upload",
+        "Maven"
+      ],
+
+      github: "https://github.com/yourusername/ai-audio-transcription",
       live: "",
       featured: false,
     },

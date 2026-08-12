@@ -91,7 +91,7 @@ const Contact = () => {
 
                 {/* Description */}
                 <p className="text-black/70 dark:text-gray-300 leading-relaxed mb-8 max-w-xl">
-                  Have a project in mind, a question to ask, or just want
+                  Have a project in mind, a question, or just want
                   to say hello? I'd love to hear from you!
                 </p>
 
