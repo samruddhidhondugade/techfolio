@@ -41,8 +41,15 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
   const scrollToSection = (href) => {
     const element = document.querySelector(href);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-      setIsMobileMenuOpen(false);
+      if (isMobileMenuOpen) {
+        setIsMobileMenuOpen(false);
+        // Wait for mobile menu exit animation to complete before scrolling
+        setTimeout(() => {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }, 300);
+      } else {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
     }
   };
 
